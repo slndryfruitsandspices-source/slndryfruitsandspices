@@ -1,0 +1,1243 @@
+[
+ {
+  "id": 1,
+  "slug": "california-almonds",
+  "sku": "SLN-001",
+  "name": "California Almonds",
+  "category": "Almonds",
+  "price": 850,
+  "weight": "1kg",
+  "image": "/products/california-almonds.jpg",
+  "description": "California Almonds sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": true,
+  "bestSeller": true,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 230
+   },
+   {
+    "weight": "500g",
+    "price": 442
+   },
+   {
+    "weight": "1kg",
+    "price": 850
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "slug": "mamra-almonds",
+  "sku": "SLN-002",
+  "name": "Mamra Almonds",
+  "category": "Almonds",
+  "price": 2400,
+  "weight": "1kg",
+  "image": "/products/mamra-almonds.jpg",
+  "description": "Mamra Almonds sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": true,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 648
+   },
+   {
+    "weight": "500g",
+    "price": 1248
+   },
+   {
+    "weight": "1kg",
+    "price": 2400
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "slug": "gurbandi-almonds",
+  "sku": "SLN-003",
+  "name": "Gurbandi Almonds",
+  "category": "Almonds",
+  "price": 1150,
+  "weight": "1kg",
+  "image": "/products/gurbandi-almonds.jpg",
+  "description": "Gurbandi Almonds sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 310
+   },
+   {
+    "weight": "500g",
+    "price": 598
+   },
+   {
+    "weight": "1kg",
+    "price": 1150
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "slug": "w180-cashews",
+  "sku": "SLN-004",
+  "name": "W180 Cashews",
+  "category": "Cashews",
+  "price": 1250,
+  "weight": "1kg",
+  "image": "/products/w180-cashews.jpg",
+  "description": "W180 Cashews sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": true,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 338
+   },
+   {
+    "weight": "500g",
+    "price": 650
+   },
+   {
+    "weight": "1kg",
+    "price": 1250
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "slug": "w240-cashews",
+  "sku": "SLN-005",
+  "name": "W240 Cashews",
+  "category": "Cashews",
+  "price": 1050,
+  "weight": "1kg",
+  "image": "/products/w240-cashews.jpg",
+  "description": "W240 Cashews sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": true,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 284
+   },
+   {
+    "weight": "500g",
+    "price": 546
+   },
+   {
+    "weight": "1kg",
+    "price": 1050
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "slug": "w320-cashews",
+  "sku": "SLN-006",
+  "name": "W320 Cashews",
+  "category": "Cashews",
+  "price": 900,
+  "weight": "1kg",
+  "image": "/products/w320-cashews.jpg",
+  "description": "W320 Cashews sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": true,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 243
+   },
+   {
+    "weight": "500g",
+    "price": 468
+   },
+   {
+    "weight": "1kg",
+    "price": 900
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "slug": "salted-pistachio",
+  "sku": "SLN-007",
+  "name": "Salted Pistachio",
+  "category": "Pistachios",
+  "price": 1650,
+  "weight": "1kg",
+  "image": "/products/salted-pistachio.jpg",
+  "description": "Salted Pistachio sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": true,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 446
+   },
+   {
+    "weight": "500g",
+    "price": 858
+   },
+   {
+    "weight": "1kg",
+    "price": 1650
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "slug": "roasted-pistachio",
+  "sku": "SLN-008",
+  "name": "Roasted Pistachio",
+  "category": "Pistachios",
+  "price": 1700,
+  "weight": "1kg",
+  "image": "/products/roasted-pistachio.jpg",
+  "description": "Roasted Pistachio sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 459
+   },
+   {
+    "weight": "500g",
+    "price": 884
+   },
+   {
+    "weight": "1kg",
+    "price": 1700
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "slug": "walnut-kernels",
+  "sku": "SLN-009",
+  "name": "Walnut Kernels",
+  "category": "Walnuts",
+  "price": 1100,
+  "weight": "1kg",
+  "image": "/products/walnut-kernels.jpg",
+  "description": "Walnut Kernels sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": true,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 297
+   },
+   {
+    "weight": "500g",
+    "price": 572
+   },
+   {
+    "weight": "1kg",
+    "price": 1100
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "slug": "walnut-inshell",
+  "sku": "SLN-010",
+  "name": "Walnut Inshell",
+  "category": "Walnuts",
+  "price": 650,
+  "weight": "1kg",
+  "image": "/products/walnut-inshell.jpg",
+  "description": "Walnut Inshell sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 176
+   },
+   {
+    "weight": "500g",
+    "price": 338
+   },
+   {
+    "weight": "1kg",
+    "price": 650
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "slug": "black-raisins",
+  "sku": "SLN-011",
+  "name": "Black Raisins",
+  "category": "Raisins",
+  "price": 520,
+  "weight": "1kg",
+  "image": "/products/black-raisins.jpg",
+  "description": "Black Raisins sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 140
+   },
+   {
+    "weight": "500g",
+    "price": 270
+   },
+   {
+    "weight": "1kg",
+    "price": 520
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "slug": "golden-raisins",
+  "sku": "SLN-012",
+  "name": "Golden Raisins",
+  "category": "Raisins",
+  "price": 480,
+  "weight": "1kg",
+  "image": "/products/golden-raisins.jpg",
+  "description": "Golden Raisins sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": true,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 130
+   },
+   {
+    "weight": "500g",
+    "price": 250
+   },
+   {
+    "weight": "1kg",
+    "price": 480
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "slug": "green-raisins",
+  "sku": "SLN-013",
+  "name": "Green Raisins",
+  "category": "Raisins",
+  "price": 560,
+  "weight": "1kg",
+  "image": "/products/green-raisins.jpg",
+  "description": "Green Raisins sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": true,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 151
+   },
+   {
+    "weight": "500g",
+    "price": 291
+   },
+   {
+    "weight": "1kg",
+    "price": 560
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "slug": "medjool-dates",
+  "sku": "SLN-014",
+  "name": "Medjool Dates",
+  "category": "Dates",
+  "price": 1400,
+  "weight": "1kg",
+  "image": "/products/medjool-dates.jpg",
+  "description": "Medjool Dates sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": true,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 378
+   },
+   {
+    "weight": "500g",
+    "price": 728
+   },
+   {
+    "weight": "1kg",
+    "price": 1400
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "slug": "ajwa-dates",
+  "sku": "SLN-015",
+  "name": "Ajwa Dates",
+  "category": "Dates",
+  "price": 1800,
+  "weight": "1kg",
+  "image": "/products/ajwa-dates.jpg",
+  "description": "Ajwa Dates sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 486
+   },
+   {
+    "weight": "500g",
+    "price": 936
+   },
+   {
+    "weight": "1kg",
+    "price": 1800
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "slug": "kimia-dates",
+  "sku": "SLN-016",
+  "name": "Kimia Dates",
+  "category": "Dates",
+  "price": 450,
+  "weight": "1kg",
+  "image": "/products/kimia-dates.jpg",
+  "description": "Kimia Dates sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 122
+   },
+   {
+    "weight": "500g",
+    "price": 234
+   },
+   {
+    "weight": "1kg",
+    "price": 450
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "slug": "safawi-dates",
+  "sku": "SLN-017",
+  "name": "Safawi Dates",
+  "category": "Dates",
+  "price": 950,
+  "weight": "1kg",
+  "image": "/products/safawi-dates.jpg",
+  "description": "Safawi Dates sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": true,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 256
+   },
+   {
+    "weight": "500g",
+    "price": 494
+   },
+   {
+    "weight": "1kg",
+    "price": 950
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "slug": "premium-figs",
+  "sku": "SLN-018",
+  "name": "Premium Figs",
+  "category": "Figs",
+  "price": 1200,
+  "weight": "1kg",
+  "image": "/products/premium-figs.jpg",
+  "description": "Premium Figs sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 324
+   },
+   {
+    "weight": "500g",
+    "price": 624
+   },
+   {
+    "weight": "1kg",
+    "price": 1200
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "slug": "dried-apricots",
+  "sku": "SLN-019",
+  "name": "Dried Apricots",
+  "category": "Apricots",
+  "price": 780,
+  "weight": "1kg",
+  "image": "/products/dried-apricots.jpg",
+  "description": "Dried Apricots sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 211
+   },
+   {
+    "weight": "500g",
+    "price": 406
+   },
+   {
+    "weight": "1kg",
+    "price": 780
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "slug": "pumpkin-seeds",
+  "sku": "SLN-020",
+  "name": "Pumpkin Seeds",
+  "category": "Seeds",
+  "price": 620,
+  "weight": "1kg",
+  "image": "/products/pumpkin-seeds.jpg",
+  "description": "Pumpkin Seeds sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 167
+   },
+   {
+    "weight": "500g",
+    "price": 322
+   },
+   {
+    "weight": "1kg",
+    "price": 620
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "slug": "sunflower-seeds",
+  "sku": "SLN-021",
+  "name": "Sunflower Seeds",
+  "category": "Seeds",
+  "price": 360,
+  "weight": "1kg",
+  "image": "/products/sunflower-seeds.jpg",
+  "description": "Sunflower Seeds sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": true,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 97
+   },
+   {
+    "weight": "500g",
+    "price": 187
+   },
+   {
+    "weight": "1kg",
+    "price": 360
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "slug": "chia-seeds",
+  "sku": "SLN-022",
+  "name": "Chia Seeds",
+  "category": "Seeds",
+  "price": 420,
+  "weight": "1kg",
+  "image": "/products/chia-seeds.jpg",
+  "description": "Chia Seeds sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 113
+   },
+   {
+    "weight": "500g",
+    "price": 218
+   },
+   {
+    "weight": "1kg",
+    "price": 420
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "slug": "flax-seeds",
+  "sku": "SLN-023",
+  "name": "Flax Seeds",
+  "category": "Seeds",
+  "price": 240,
+  "weight": "1kg",
+  "image": "/products/flax-seeds.jpg",
+  "description": "Flax Seeds sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 65
+   },
+   {
+    "weight": "500g",
+    "price": 125
+   },
+   {
+    "weight": "1kg",
+    "price": 240
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "slug": "turmeric-powder",
+  "sku": "SLN-024",
+  "name": "Turmeric Powder",
+  "category": "Spices",
+  "price": 260,
+  "weight": "1kg",
+  "image": "/products/turmeric-powder.jpg",
+  "description": "Turmeric Powder sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 70
+   },
+   {
+    "weight": "500g",
+    "price": 135
+   },
+   {
+    "weight": "1kg",
+    "price": 260
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "slug": "red-chilli-powder",
+  "sku": "SLN-025",
+  "name": "Red Chilli Powder",
+  "category": "Spices",
+  "price": 380,
+  "weight": "1kg",
+  "image": "/products/red-chilli-powder.jpg",
+  "description": "Red Chilli Powder sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": true,
+  "bestSeller": true,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 103
+   },
+   {
+    "weight": "500g",
+    "price": 198
+   },
+   {
+    "weight": "1kg",
+    "price": 380
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "slug": "coriander-powder",
+  "sku": "SLN-026",
+  "name": "Coriander Powder",
+  "category": "Spices",
+  "price": 220,
+  "weight": "1kg",
+  "image": "/products/coriander-powder.jpg",
+  "description": "Coriander Powder sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 59
+   },
+   {
+    "weight": "500g",
+    "price": 114
+   },
+   {
+    "weight": "1kg",
+    "price": 220
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "slug": "cumin-seeds",
+  "sku": "SLN-027",
+  "name": "Cumin Seeds",
+  "category": "Spices",
+  "price": 480,
+  "weight": "1kg",
+  "image": "/products/cumin-seeds.jpg",
+  "description": "Cumin Seeds sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 130
+   },
+   {
+    "weight": "500g",
+    "price": 250
+   },
+   {
+    "weight": "1kg",
+    "price": 480
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "slug": "black-pepper",
+  "sku": "SLN-028",
+  "name": "Black Pepper",
+  "category": "Spices",
+  "price": 780,
+  "weight": "1kg",
+  "image": "/products/black-pepper.jpg",
+  "description": "Black Pepper sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 211
+   },
+   {
+    "weight": "500g",
+    "price": 406
+   },
+   {
+    "weight": "1kg",
+    "price": 780
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "slug": "cardamom",
+  "sku": "SLN-029",
+  "name": "Cardamom",
+  "category": "Spices",
+  "price": 3200,
+  "weight": "1kg",
+  "image": "/products/cardamom.jpg",
+  "description": "Cardamom sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": true,
+  "bestSeller": true,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 864
+   },
+   {
+    "weight": "500g",
+    "price": 1664
+   },
+   {
+    "weight": "1kg",
+    "price": 3200
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "slug": "cloves",
+  "sku": "SLN-030",
+  "name": "Cloves",
+  "category": "Spices",
+  "price": 1300,
+  "weight": "1kg",
+  "image": "/products/cloves.jpg",
+  "description": "Cloves sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 351
+   },
+   {
+    "weight": "500g",
+    "price": 676
+   },
+   {
+    "weight": "1kg",
+    "price": 1300
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "slug": "cinnamon",
+  "sku": "SLN-031",
+  "name": "Cinnamon",
+  "category": "Spices",
+  "price": 640,
+  "weight": "1kg",
+  "image": "/products/cinnamon.jpg",
+  "description": "Cinnamon sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 173
+   },
+   {
+    "weight": "500g",
+    "price": 333
+   },
+   {
+    "weight": "1kg",
+    "price": 640
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "slug": "star-anise",
+  "sku": "SLN-032",
+  "name": "Star Anise",
+  "category": "Spices",
+  "price": 1500,
+  "weight": "1kg",
+  "image": "/products/star-anise.jpg",
+  "description": "Star Anise sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 405
+   },
+   {
+    "weight": "500g",
+    "price": 780
+   },
+   {
+    "weight": "1kg",
+    "price": 1500
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "slug": "nutmeg",
+  "sku": "SLN-033",
+  "name": "Nutmeg",
+  "category": "Spices",
+  "price": 1900,
+  "weight": "1kg",
+  "image": "/products/nutmeg.jpg",
+  "description": "Nutmeg sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": true,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 513
+   },
+   {
+    "weight": "500g",
+    "price": 988
+   },
+   {
+    "weight": "1kg",
+    "price": 1900
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "slug": "mace",
+  "sku": "SLN-034",
+  "name": "Mace",
+  "category": "Spices",
+  "price": 3600,
+  "weight": "1kg",
+  "image": "/products/mace.jpg",
+  "description": "Mace sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 972
+   },
+   {
+    "weight": "500g",
+    "price": 1872
+   },
+   {
+    "weight": "1kg",
+    "price": 3600
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "slug": "garam-masala",
+  "sku": "SLN-035",
+  "name": "Garam Masala",
+  "category": "Masalas",
+  "price": 640,
+  "weight": "1kg",
+  "image": "/products/garam-masala.jpg",
+  "description": "Garam Masala sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 173
+   },
+   {
+    "weight": "500g",
+    "price": 333
+   },
+   {
+    "weight": "1kg",
+    "price": 640
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "slug": "biryani-masala",
+  "sku": "SLN-036",
+  "name": "Biryani Masala",
+  "category": "Masalas",
+  "price": 720,
+  "weight": "1kg",
+  "image": "/products/biryani-masala.jpg",
+  "description": "Biryani Masala sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": true,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 194
+   },
+   {
+    "weight": "500g",
+    "price": 374
+   },
+   {
+    "weight": "1kg",
+    "price": 720
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "slug": "kitchen-king-masala",
+  "sku": "SLN-037",
+  "name": "Kitchen King Masala",
+  "category": "Masalas",
+  "price": 560,
+  "weight": "1kg",
+  "image": "/products/kitchen-king-masala.jpg",
+  "description": "Kitchen King Masala sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": true,
+  "bestSeller": false,
+  "options": [
+   {
+    "weight": "250g",
+    "price": 151
+   },
+   {
+    "weight": "500g",
+    "price": 291
+   },
+   {
+    "weight": "1kg",
+    "price": 560
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "slug": "dry-fruit-gift-box-small",
+  "sku": "SLN-038",
+  "name": "Dry Fruit Gift Box Small",
+  "category": "Gift Packs",
+  "price": 799,
+  "weight": "1 box",
+  "image": "/products/dry-fruit-gift-box-small.jpg",
+  "description": "Dry Fruit Gift Box Small sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": false,
+  "options": []
+ },
+ {
+  "id": 39,
+  "slug": "dry-fruit-gift-box-medium",
+  "sku": "SLN-039",
+  "name": "Dry Fruit Gift Box Medium",
+  "category": "Gift Packs",
+  "price": 1499,
+  "weight": "1 box",
+  "image": "/products/dry-fruit-gift-box-medium.jpg",
+  "description": "Dry Fruit Gift Box Medium sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": true,
+  "options": []
+ },
+ {
+  "id": 40,
+  "slug": "dry-fruit-gift-box-premium",
+  "sku": "SLN-040",
+  "name": "Dry Fruit Gift Box Premium",
+  "category": "Gift Packs",
+  "price": 2999,
+  "weight": "1 box",
+  "image": "/products/dry-fruit-gift-box-premium.jpg",
+  "description": "Dry Fruit Gift Box Premium sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
+  "benefits": [
+   "Fresh and naturally processed",
+   "Hygienically packed",
+   "Rich in nutrients"
+  ],
+  "featured": false,
+  "bestSeller": true,
+  "options": []
+ }
+]
