@@ -20,7 +20,7 @@ export default function Home() {
             <a className="btn ghostl" target="_blank" rel="noopener" href={waLink(`Hello ${BRAND}, I have a question.`)}>Contact on WhatsApp</a></div>
         </div>
         <ul className="index" aria-label="Categories">
-          {categories.map((c) => <li key={c}><span>{c}</span><span>{of(c).length}</span></li>)}
+          {categories.map((c) => <li key={c}><span>{c}</span></li>)}
         </ul>
       </div></section>
       <Row title="Featured products" list={products.filter((p) => p.featured)} />
