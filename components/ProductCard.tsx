@@ -1,21 +1,25 @@
 "use client";
+import { useState } from "react";
 import Link from "next/link";
-import { Product, inr, waLink, BRAND } from "@/lib/products";
+import { Product, inr, waLink, BRAND, kgLabel } from "@/lib/products";
 import { useCart } from "@/lib/cart";
 import ProductImage from "./ProductImage";
+import KgSelect from "./KgSelect";
 export default function ProductCard({ p }: { p: Product }) {
   const { add } = useCart();
+  const [kg, setKg] = useState(1);
   return (
     <article className="card">
       <Link href={`/products/${p.slug}`} className="thumb"><ProductImage src={p.image} name={p.name} /></Link>
       <div className="info">
         <small>{p.category}</small>
         <h3><Link href={`/products/${p.slug}`}>{p.name}</Link></h3>
-        <p className="price">{inr(p.price)} <small>/ {p.weight}</small></p>
+        <p className="price">{inr(p.price)} <small>per kg</small></p>
+        <div className="row"><KgSelect value={kg} onChange={setKg} /><b>{inr(p.price * kg)}</b></div>
         <div className="row">
-          <button className="btn" onClick={() => add(p.id, p.weight)}>Add to cart</button>
+          <button className="btn" onClick={() => add(p.id, kg)}>Add to cart</button>
           <a className="btn ghost" target="_blank" rel="noopener"
-            href={waLink(`Hello ${BRAND}, I would like to order ${p.name} (${p.weight}) for ${inr(p.price)}.`)}>Buy on WhatsApp</a>
+            href={waLink(`Hello ${BRAND}, I would like to order ${p.name} - ${kgLabel(kg)} for ${inr(p.price * kg)}.`)}>Buy on WhatsApp</a>
         </div>
       </div>
     </article>
