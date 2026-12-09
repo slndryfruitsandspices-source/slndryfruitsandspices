@@ -32,6 +32,7 @@ export default function Cart() {
         <textarea required rows={3} placeholder="Full delivery address with pincode" value={f.address} onChange={(e) => setF({ ...f, address: e.target.value })} />
         <textarea rows={2} placeholder="Notes (optional)" value={f.notes} onChange={(e) => setF({ ...f, notes: e.target.value })} />
       </form>
+      <p className="paynote"><b>How payment works:</b> After you order on WhatsApp, we confirm availability and send you a payment QR code in the chat. Once your payment is done, we start delivery.</p>
       {!ready && <p role="status">Fill in your name, phone number and address to place the order.</p>}
       <div className="row">
         {ready
