@@ -6,6 +6,7 @@
   "name": "California Almonds",
   "category": "Almonds",
   "price": 850,
+  "discount": 10,
   "weight": "1kg",
   "image": "/products/california-almonds.jpg",
   "description": "California Almonds sourced fresh and packed in small batches by SLN Dry Fruits & Spices.",
