@@ -1,11 +1,20 @@
 "use client";
+import { useState } from "react";
 import Link from "next/link";
 import { useCart } from "@/lib/cart";
-import { byId, inr } from "@/lib/products";
+import { byId, inr, kgLabel, waLink, BRAND } from "@/lib/products";
 import KgSelect from "@/components/KgSelect";
 export default function Cart() {
-  const { lines, total, setKg, remove, clear, orderLink } = useCart();
+  const { lines, total, setKg, remove, clear } = useCart();
+  const [f, setF] = useState({ name: "", phone: "", address: "", notes: "" });
   if (!lines.length) return <section className="wrap sec"><h1>Your cart is empty</h1><Link className="btn" href="/products">Browse products</Link></section>;
+  const ready = f.name.trim() && f.phone.trim() && f.address.trim();
+  const message =
+    `Hello ${BRAND},\n\nI would like to order:\n\n` +
+    lines.map((l) => `${byId(l.id)!.name} - ${kgLabel(l.kg)}`).join("\n") +
+    `\n\nTotal Amount: ${inr(total)}\n\nName: ${f.name}\nPhone: ${f.phone}\nDelivery address: ${f.address}` +
+    (f.notes.trim() ? `\nNotes: ${f.notes}` : "") +
+    `\n\nPlease confirm availability.`;
   return (
     <section className="wrap sec"><h1>Your cart</h1>
       {lines.map((l) => { const p = byId(l.id)!; return (
@@ -16,7 +25,18 @@ export default function Cart() {
           <button className="link" onClick={() => remove(l.id)}>Remove</button>
         </div>); })}
       <h2>Order summary: {inr(total)}</h2>
-      <div className="row"><a className="btn gold" target="_blank" rel="noopener" href={orderLink()}>Order on WhatsApp</a>
+      <h2>Delivery details</h2>
+      <form className="deliver" onSubmit={(e) => e.preventDefault()}>
+        <input required placeholder="Your name" value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} />
+        <input required type="tel" placeholder="Phone number" value={f.phone} onChange={(e) => setF({ ...f, phone: e.target.value })} />
+        <textarea required rows={3} placeholder="Full delivery address with pincode" value={f.address} onChange={(e) => setF({ ...f, address: e.target.value })} />
+        <textarea rows={2} placeholder="Notes (optional)" value={f.notes} onChange={(e) => setF({ ...f, notes: e.target.value })} />
+      </form>
+      {!ready && <p role="status">Fill in your name, phone number and address to place the order.</p>}
+      <div className="row">
+        {ready
+          ? <a className="btn gold" target="_blank" rel="noopener" href={waLink(message)}>Order on WhatsApp</a>
+          : <button className="btn gold" disabled style={{ opacity: 0.5, cursor: "not-allowed" }}>Order on WhatsApp</button>}
         <button className="btn ghost" onClick={clear}>Clear cart</button></div>
     </section>
   );
