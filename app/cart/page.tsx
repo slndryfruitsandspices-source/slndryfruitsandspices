@@ -6,14 +6,14 @@ import { byId, inr, kgLabel, waLink, BRAND, salePrice } from "@/lib/products";
 import PriceTag from "@/components/PriceTag";
 import KgSelect from "@/components/KgSelect";
 export default function Cart() {
-  const { lines, total, setKg, remove, clear } = useCart();
+  const { lines, total, mrp, saved, setKg, remove, clear } = useCart();
   const [f, setF] = useState({ name: "", phone: "", address: "", notes: "" });
   if (!lines.length) return <section className="wrap sec"><h1>Your cart is empty</h1><Link className="btn" href="/products">Browse products</Link></section>;
   const ready = f.name.trim() && f.phone.trim() && f.address.trim();
   const message =
     `Hello ${BRAND},\n\nI would like to order:\n\n` +
     lines.map((l) => `${byId(l.id)!.name} - ${kgLabel(l.kg)}`).join("\n") +
-    `\n\nTotal Amount: ${inr(total)}\n\nName: ${f.name}\nPhone: ${f.phone}\nDelivery address: ${f.address}` +
+    `\n\nTotal: ${inr(mrp)}\nDiscount: -${inr(saved)}\nAmount to pay: ${inr(total)}\n\nName: ${f.name}\nPhone: ${f.phone}\nDelivery address: ${f.address}` +
     (f.notes.trim() ? `\nNotes: ${f.notes}` : "") +
     `\n\nPlease confirm availability.`;
   return (
@@ -25,7 +25,12 @@ export default function Cart() {
           <b>{inr(salePrice(p) * l.kg)}</b>
           <button className="link" onClick={() => remove(l.id)}>Remove</button>
         </div>); })}
-      <h2>Order summary: {inr(total)}</h2>
+      <h2>Order summary</h2>
+      <dl className="sum">
+        <div><dt>Total</dt><dd>{inr(mrp)}</dd></div>
+        <div><dt>Discount</dt><dd>-{inr(saved)}</dd></div>
+        <div className="pay"><dt>Amount to pay</dt><dd>{inr(total)}</dd></div>
+      </dl>
       <h2>Delivery details</h2>
       <form className="deliver" onSubmit={(e) => e.preventDefault()}>
         <input required placeholder="Your name" value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} />
