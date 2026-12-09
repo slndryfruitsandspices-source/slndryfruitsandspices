@@ -1,6 +1,6 @@
 "use client";
 import { createContext, useContext, useEffect, useState, ReactNode } from "react";
-import { byId, BRAND, inr, waLink, kgLabel } from "./products";
+import { byId, BRAND, inr, waLink, kgLabel, salePrice } from "./products";
 
 type Line = { id: number; kg: number };
 type Ctx = {
@@ -18,7 +18,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
   useEffect(() => { try { setLines(JSON.parse(localStorage.getItem("sln-cart-kg") || "[]")); } catch {} }, []);
   const save = (l: Line[]) => { setLines(l); try { localStorage.setItem("sln-cart-kg", JSON.stringify(l)); } catch {} };
   const valid = lines.filter((l) => byId(l.id));
-  const total = valid.reduce((s, l) => s + byId(l.id)!.price * l.kg, 0);
+  const total = valid.reduce((s, l) => s + salePrice(byId(l.id)!) * l.kg, 0);
   const ctx: Ctx = {
     lines: valid, total, count: valid.length,
     add: (id, kg) => save(valid.some((l) => l.id === id)
