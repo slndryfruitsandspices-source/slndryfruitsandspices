@@ -45,3 +45,4 @@ form{display:grid;gap:12px;align-content:start}.prose{max-width:68ch}
 footer{background:var(--pist);color:#fff;padding:24px 0;margin-top:40px;font-size:.9rem}
 @media(max-width:760px){.herogrid,.detail{grid-template-columns:1fr}.line{grid-template-columns:1fr 1fr}.hero{padding:44px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.pt s{color:var(--mute);font-weight:400}.pt em{font-style:normal;font-size:.78rem;background:var(--gold);color:#1a1a1a;padding:2px 7px;border-radius:99px;margin-left:4px}
